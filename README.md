@@ -2,8 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=220&section=header&text=Sukruti%20Konhar&fontSize=46&fontColor=ffffff&fontAlignY=48&desc=Frontend%20Engineer%20%7C%20React%20%2F%20Next.js%20%2F%20TypeScript&descSize=18&descAlignY=65&descColor=e0e7ff" width="100%"/>
 </div>
 
-<br/>
-
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sukrutikonhar)
@@ -11,10 +9,10 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sukrutikonhar)
 &nbsp;
 ![Location](https://img.shields.io/badge/Bengaluru%2C%20India-6366f1?style=for-the-badge&logo=googlemaps&logoColor=white)
+&nbsp;
+![Experience](https://img.shields.io/badge/Experience-5%20Years-22c55e?style=for-the-badge&logo=checkmarx&logoColor=white)
 
 </div>
-
-<br/>
 
 ---
 
@@ -23,16 +21,30 @@
 ```typescript
 const sukruti = {
   role        : "Frontend Engineer",
-  experience  : "4+ years",
+  experience  : "5 years",
+  location    : "Bengaluru, India · open to remote & hybrid",
   stack       : ["React.js", "Next.js", "TypeScript"],
-  domains     : ["ESG & Sustainability Tech", "AI-Integrated Products", "Enterprise SaaS"],
+  domains     : ["ESG & Sustainability Tech", "AI-Integrated Products", "Enterprise SaaS", "Field Services"],
   currentFocus: "Building scalable frontend systems for complex, domain-rich products",
 };
 ```
 
-Frontend engineer with **4+ years of experience** building production SaaS across ESG reporting, field service platforms, and recruitment tools. I specialise in complex, domain-rich UIs — multi-tenant dashboards, regulatory data flows, and AI-assisted interfaces that make model output usable for real people.
+Frontend engineer with **5 years of experience** building production-grade SaaS across **ESG reporting**, **multi-region field service platforms**, and **AI-powered recruitment tools**.
 
-<br/>
+My work sits at the intersection of **clean frontend architecture** and **complex business domains** — regulatory ESG data flows, multi-tenant dashboards, audit trails, and AI-assisted workflows. For the last couple of years I've worked in teams shipping AI capabilities (**anomaly detection, LLM-assisted features**) into enterprise software, owning the interfaces that make model output understandable and actionable for real users.
+
+---
+
+### 💼 &nbsp;Experience highlights
+
+- 🗓️ **5 years** building and shipping production frontends end to end — from Figma to deployment
+- 🏢 **3 production SaaS products** shipped across sustainability, recruitment, and field services
+- 🌍 Products used by organisations across **India, APAC, and Europe**
+- 📑 Deep domain knowledge of **CSRD, BRSR, and GHG Protocol** sustainability reporting
+- 🤖 Built **AI-facing UIs** — LLM-powered screening, AI data insights, anomaly detection, and AI-to-human review handoffs
+- 🧱 Designed **multi-tenant architectures**, reusable component systems, and scalable state management
+- 🔌 Integrated **REST APIs, webhook-driven flows, and third-party services** into product UIs
+- 🤝 Collaborated closely with product, design, and backend/ML teams on feature delivery
 
 ---
 
@@ -45,6 +57,8 @@ Frontend engineer with **4+ years of experience** building production SaaS acros
 ![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)
 
 #### UI & State Management
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
@@ -54,16 +68,20 @@ Frontend engineer with **4+ years of experience** building production SaaS acros
 ![React Query](https://img.shields.io/badge/React%20Query-%23FF4154.svg?style=flat-square&logo=reactquery&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-%23593d88.svg?style=flat-square&logo=redux&logoColor=white)
 
+#### APIs & Integrations
+![REST APIs](https://img.shields.io/badge/REST%20APIs-%23005571.svg?style=flat-square&logo=fastapi&logoColor=white)
+![Webhooks](https://img.shields.io/badge/Webhooks-%23C73A63.svg?style=flat-square&logo=webauthn&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM%20APIs-%23412991.svg?style=flat-square&logo=openai&logoColor=white)
+
 #### Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=flat-square&logo=visual-studio-code&logoColor=white)
 
 </div>
-
-<br/>
 
 ---
 
@@ -73,9 +91,13 @@ Frontend engineer with **4+ years of experience** building production SaaS acros
 <tr>
 <td width="50%" valign="top">
 
-**🌱 ecoPRISM**
+**🌱 ecoPRISM** — *Enterprise ESG & Sustainability Reporting*
 
-Enterprise ESG and sustainability reporting platform covering **CSRD, BRSR, and GHG frameworks**. Built multi-tenant dashboards, data input flows, audit trail UIs, AI-powered data insights, and regulatory report generation. Used by organisations across India, APAC, and Europe where sustainability disclosure is becoming mandatory.
+Platform covering **CSRD, BRSR, and GHG frameworks**, used by organisations across India, APAC, and Europe where sustainability disclosure is becoming mandatory.
+
+- Multi-tenant dashboards & regulatory data input flows
+- Audit trail UIs and report generation
+- AI-powered data insights & anomaly flagging
 
 `React` `Next.js` `TypeScript` `REST APIs` `Multi-tenant`
 
@@ -84,18 +106,26 @@ Enterprise ESG and sustainability reporting platform covering **CSRD, BRSR, and 
 
 **🤖 AI-Integrated Recruitment Platform**
 
-Frontend engineering on a recruitment tool with AI-powered features. Built candidate evaluation interfaces, integrated with AI backend APIs for resume screening and scoring, and designed the interface layer that surfaces model output clearly to human reviewers.
+Recruitment tool with AI at the core of the hiring workflow.
 
-`React` `TypeScript` `AI APIs` `REST APIs`
+- Candidate evaluation interfaces
+- Integration with LLM-powered resume screening & scoring APIs
+- AI-to-human handoff UX that surfaces model output clearly to reviewers
+
+`React` `TypeScript` `LLM APIs` `REST APIs`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🔧 [Arreglio](https://github.com/sukrutikonhar/arreglio-store-admin)**
+**🔧 [Arreglio](https://github.com/sukrutikonhar/arreglio-store-admin)** — *Multi-Region Repair Services*
 
-Multi-region repair service platform. Built booking flows, service management dashboards, and operations admin tooling that runs daily across geographic regions.
+Repair service marketplace operating across multiple geographic regions.
+
+- Customer booking flows
+- Service management dashboards
+- Operations admin tooling used daily by ops teams
 
 `React` `Next.js` `TypeScript`
 
@@ -104,17 +134,14 @@ Multi-region repair service platform. Built booking flows, service management da
 
 **⚡ Building next**
 
-Deepening hands-on skills with LLM APIs and AI-integrated frontend architecture:
+Side projects to deepen hands-on work with LLM APIs and AI-integrated frontend architecture:
 
-→ AI Resume Analyzer *(in progress)*
-
-→ AI ESG Report Generator *(planned)*
+- 🔨 **AI Resume Analyzer** — resume + job description → structured gap analysis & rewrite suggestions *(in progress)*
+- 🧪 **AI ESG Report Generator** — BRSR/CSRD report sections from raw sustainability data *(planned)*
 
 </td>
 </tr>
 </table>
-
-<br/>
 
 ---
 
@@ -122,21 +149,13 @@ Deepening hands-on skills with LLM APIs and AI-integrated frontend architecture:
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=sukrutikonhar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-&nbsp;&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukrutikonhar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sukrutikonhar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats" />
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sukrutikonhar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=sukrutikonhar&theme=tokyonight&hide_border=true" height="160" alt="GitHub streak" />
 
 </div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sukrutikonhar&theme=tokyonight&hide_border=true" height="150"/>
-
-</div>
-
-<br/>
 
 ---
 
@@ -145,13 +164,24 @@ Deepening hands-on skills with LLM APIs and AI-integrated frontend architecture:
 ```
 ESG / Sustainability     ████████████████████  CSRD · BRSR · GHG · Multi-region enterprise
 Frontend Architecture    ██████████████████░░  Component systems · State management · Performance
-AI-Integrated UI         ████████████░░░░░░░░  AI feature interfaces · Model output UX · API integration
 Enterprise SaaS          ████████████████░░░░  Multi-tenant · Audit trails · Regulatory compliance
+AI-Integrated UI         ██████████████░░░░░░  LLM features · Anomaly detection · Model output UX
+Field Services           ████████████░░░░░░░░  Booking flows · Ops dashboards · Multi-region
 ```
 
-<br/>
-
 ---
+
+### 🤝 &nbsp;Let's connect
+
+I enjoy working with teams building complex, domain-rich products on modern frontend stacks. Based in **Bengaluru, India** — open to remote and hybrid.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sukrutikonhar)
+
+![Profile views](https://komarev.com/ghpvc/?username=sukrutikonhar&color=6366f1&style=flat-square&label=Profile+views)
+
+</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=6366f1&height=80&section=footer" width="100%"/>
